@@ -109,8 +109,8 @@ c2.metric("Cost per insured adult",
           delta_color="inverse",
           help="State cost per newly insured adult, compared with Pathways' cost per enrollee")
 c2.caption("95% interval: " + (
-    f"${state_cost_m * 1e6 / insured_hi:,.0f} to " +
-    (f"${state_cost_m * 1e6 / insured_lo:,.0f}" if insured_lo > 0 else "no upper bound")
+    f"\\${state_cost_m * 1e6 / insured_hi:,.0f} to " +
+    (f"\\${state_cost_m * 1e6 / insured_lo:,.0f}" if insured_lo > 0 else "no upper bound")
     if insured_hi > 0 else "not defined"))
 c3.metric("Clears break-even", f"{p_clear:.0%}", help="Chance the effect clears break-even, from the estimate's sampling distribution")
 c3.caption(f"Break-even: {breakeven_pts:.1f} points ({breakeven_people:,.0f} adults). "

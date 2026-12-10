@@ -4,7 +4,7 @@ ECON 5200 Final Project. A staggered difference-in-differences study of whether 
 
 **Dashboard:** https://medicaidapppy-rv6mxhjspgvjpbibtjjjyn.streamlit.app/
 
-**Video:** [add link]
+**Video:** https://drive.google.com/file/d/1Qiu-buVjTeVy1tZqbLFavXFDBGgQNpSF/view?usp=sharing
 
 ## The question and the decision
 

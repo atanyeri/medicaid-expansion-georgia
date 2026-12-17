@@ -32,6 +32,8 @@ ECON 5200 Final Project. A staggered difference-in-differences study of whether 
 | `data/acs_medicaid_state_year.csv` | State-year counts, 2011–2024 (no 2020), from ACS 1-year tables C27016, B23025, B19013, B05001. |
 | `data/expansion_dates.csv` | Expansion implementation dates (KFF) and the first ACS year each state counts as treated. |
 | `build_acs_panel.py` | Rebuilds the data file from the Census Bureau (internet needed, no API key). |
+| `medicaid_did.py` | Module: builds the panel, runs the naive comparison and the Goodman-Bacon decomposition of the TWFE estimate. Writes `numbers_diagnostics.json`. |
+| `numbers_diagnostics.json` | The naive-comparison and decomposition numbers the final report quotes. |
 
 ## The dashboard
 

@@ -49,11 +49,14 @@ It shows newly insured Georgians and the state cost per newly insured adult, wit
 ## Reproduce
 
 ```bash
-pip install pandas numpy scipy statsmodels matplotlib requests streamlit
+pip install pandas numpy scipy statsmodels matplotlib requests streamlit jupyter
 python build_acs_panel.py                 # optional: re-download the data
-jupyter nbconvert --to notebook --execute milestone2_analysis.ipynb
+python medicaid_did.py                    # naive comparison and TWFE decomposition -> numbers_diagnostics.json
+jupyter nbconvert --to notebook --execute milestone2_analysis.ipynb   # causal estimates -> numbers_m2.json
 streamlit run medicaid_app.py
 ```
+
+`medicaid_did.py` runs in seconds; the notebook takes about three minutes, mostly the randomization inference.
 
 The notebook runs in about three minutes, mostly the randomization inference.
 
